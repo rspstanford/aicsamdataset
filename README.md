@@ -4,4 +4,4 @@ The most recent version of the dataset was updated on Dec. 23, 2026. Latest upda
 * Add Mitchell, Coatney, Steven Erickson, Pennington, Burks, and Oney to 2026 cases
 * Add sentences for Herrera (x2), Raymond Mason, Bender
 
-Anyone is invited to make use of this dataset, which I believe is the most comprehensive public list of federal criminal AI-CSAM cases collected to date.
+Anyone is invited to make use of this dataset, which I believe is the most comprehensive public list of federal criminal AI-CSAM cases collected to date. The cases in the dataset are also tagged on CourtListener at: https://www.courtlistener.com/tags/rianap1981/aicsam/
